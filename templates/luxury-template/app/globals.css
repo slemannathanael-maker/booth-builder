@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-jet:      #080808;
+  --color-dark:     #141414;
+  --color-charcoal: #222222;
+  --color-gold:     #C9A84C;
+  --color-gold-dim: #8A6F30;
+  --color-ivory:    #F5F0E8;
+  --color-muted:    #888888;
+  --color-border:   #2A2A2A;
+  --font-sans:      var(--font-inter);
+  --font-display:   var(--font-garamond);
+}
+
+body {
+  background: #080808;
+  color: #F5F0E8;
+  font-family: var(--font-inter), Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-garamond), "EB Garamond", Georgia, serif;
+}
+
+@keyframes slowZoom {
+  from { transform: scale(1); }
+  to   { transform: scale(1.06); }
+}
+
+@keyframes goldPulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.6; }
+}
+
+.gold-rule {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.gold-rule::before,
+.gold-rule::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--color-gold);
+  opacity: 0.4;
+}
+
+.nav-gold::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--color-gold);
+  transition: width 0.4s ease;
+}
+.nav-gold:hover::after { width: 100%; }
+.nav-gold {
+  position: relative;
+  transition: color 0.3s ease;
+}
+.nav-gold:hover { color: var(--color-gold); }

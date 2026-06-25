@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #F5EDD8;
+  --color-parchment: #EDE0C4;
+  --color-brown: #2C1A0E;
+  --color-rust: #B5451B;
+  --color-gold: #C9903A;
+  --color-warm-gray: #8B7B6B;
+  --color-border: #D4C4A8;
+  --color-white: #FFFFFF;
+  --font-sans: var(--font-lora);
+  --font-display: var(--font-playfair);
+}
+
+body {
+  background: #F5EDD8;
+  color: #2C1A0E;
+  font-family: var(--font-lora), Lora, Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-playfair), "Playfair Display", Georgia, serif;
+}
+
+/* ── Vintage zoom for hero ─────────────────────────────────────── */
+@keyframes vintageZoom {
+  from { transform: scale(1); }
+  to   { transform: scale(1.08); }
+}
+
+/* ── Sepia reveal ──────────────────────────────────────────────── */
+@keyframes sepiaReveal {
+  from { filter: sepia(0.6) brightness(0.9); }
+  to   { filter: sepia(0) brightness(1); }
+}
+
+.photo-vintage {
+  filter: sepia(0.35);
+  transition: filter 0.6s ease, transform 0.5s ease;
+}
+.photo-vintage:hover {
+  filter: sepia(0);
+  transform: scale(1.03);
+}
+
+/* ── Gallery photo hover ───────────────────────────────────────── */
+.gallery-photo {
+  filter: sepia(0.35);
+  transition: filter 0.6s ease, transform 0.6s ease;
+}
+.gallery-photo:hover {
+  filter: sepia(0);
+  transform: scale(1.04);
+}
+
+/* ── Animated rule ─────────────────────────────────────────────── */
+@keyframes ruleDraw {
+  from { width: 0; }
+  to   { width: 100%; }
+}
+
+.rule-animated {
+  animation: ruleDraw 1.2s ease forwards;
+}
+
+/* ── Nav link diamond indicator ────────────────────────────────── */
+.vintage-nav-link {
+  position: relative;
+  transition: color 0.3s ease;
+}
+.vintage-nav-link::after {
+  content: '◆';
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 8px;
+  opacity: 0;
+  color: var(--color-rust);
+  transition: opacity 0.3s ease;
+}
+.vintage-nav-link:hover::after {
+  opacity: 1;
+}

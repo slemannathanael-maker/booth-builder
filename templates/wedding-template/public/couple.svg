@@ -1,0 +1,199 @@
+<svg viewBox="0 0 500 620" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Heavy blur for watercolor wash splashes -->
+    <filter id="wash" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <!-- Light blur for medium splashes -->
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <!-- Painterly edge for figures -->
+    <filter id="paint" x="-4%" y="-4%" width="108%" height="108%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="4" seed="2" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" xChannelSelector="R" yChannelSelector="G" result="displaced"/>
+      <feGaussianBlur in="displaced" stdDeviation="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- WATERCOLOR BACKGROUND WASHES                       -->
+  <!-- ═══════════════════════════════════════════════════ -->
+
+  <!-- Main large rose wash -->
+  <ellipse cx="225" cy="535" rx="210" ry="80" fill="#E8B4BC" opacity="0.38" filter="url(#wash)"/>
+  <!-- Overlapping mauve wash -->
+  <ellipse cx="190" cy="520" rx="160" ry="65" fill="#D4919E" opacity="0.22" filter="url(#wash)"/>
+  <!-- Left earth-tone drip -->
+  <ellipse cx="75" cy="490" rx="80" ry="55" fill="#C4A882" opacity="0.32" filter="url(#wash)"/>
+  <!-- Right warm grey wash (groom side) -->
+  <ellipse cx="355" cy="510" rx="115" ry="52" fill="#9A8878" opacity="0.26" filter="url(#wash)"/>
+  <!-- Deep mauve accent left -->
+  <ellipse cx="42" cy="438" rx="38" ry="55" fill="#B8869A" opacity="0.28" filter="url(#softBlur)"/>
+  <!-- Warm drip right -->
+  <ellipse cx="400" cy="455" rx="30" ry="44" fill="#8B7060" opacity="0.22" filter="url(#softBlur)"/>
+
+  <!-- Scattered drops -->
+  <circle cx="35"  cy="375" r="9"  fill="#E8B4BC" opacity="0.45" filter="url(#softBlur)"/>
+  <circle cx="428" cy="390" r="7"  fill="#C4A882" opacity="0.38" filter="url(#softBlur)"/>
+  <circle cx="115" cy="410" r="5"  fill="#D4919E" opacity="0.4"/>
+  <circle cx="360" cy="430" r="4"  fill="#9A8878" opacity="0.38"/>
+  <circle cx="58"  cy="348" r="4"  fill="#E8B4BC" opacity="0.35"/>
+  <circle cx="415" cy="345" r="3"  fill="#C4A882" opacity="0.32"/>
+
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- BRIDE  (left figure, walking away)                 -->
+  <!-- ═══════════════════════════════════════════════════ -->
+
+  <!-- Veil -->
+  <path d="M153,55 Q178,25 203,52 Q212,120 220,210 Q192,220 172,215 Q168,140 162,80 Q157,67 153,55 Z"
+        fill="#FAF7F2" opacity="0.72" filter="url(#paint)"/>
+
+  <!-- Head -->
+  <ellipse cx="174" cy="84" rx="23" ry="27" fill="#C8A07A" filter="url(#paint)"/>
+
+  <!-- Hair — updo bun -->
+  <ellipse cx="174" cy="66" rx="21" ry="15" fill="#7A5C3A" filter="url(#paint)"/>
+  <ellipse cx="183" cy="60" rx="13" ry="9"  fill="#8B6B44" opacity="0.85"/>
+  <ellipse cx="165" cy="63" rx="9"  ry="7"  fill="#6A4E2E" opacity="0.7"/>
+
+  <!-- Hair pin accent -->
+  <circle cx="188" cy="58" r="3" fill="#C9A96E" opacity="0.9"/>
+
+  <!-- Dress bodice (back view, open back gown) -->
+  <path d="M150,110 Q174,102 198,110 L204,228 Q174,238 146,228 Z"
+        fill="#FDFAF7" filter="url(#paint)"/>
+
+  <!-- Open-back detail cut -->
+  <path d="M154,112 Q165,108 174,110 Q174,165 170,220 Q158,217 151,214 Z"
+        fill="#F0E6D8" opacity="0.55"/>
+
+  <!-- Dress skirt — full flowing A-line going left -->
+  <path d="M146,226 Q108,262 65,350 Q32,400 18,458
+           Q62,472 118,462 Q150,405 170,328 Q184,278 200,238
+           Q174,240 146,226 Z"
+        fill="#FDFAF7" filter="url(#paint)"/>
+
+  <!-- Dress fold highlight -->
+  <path d="M168,230 Q168,300 162,370 Q158,420 155,460
+           Q144,462 138,456 Q142,418 146,368 Q150,300 148,232 Z"
+        fill="#EDE6DB" opacity="0.38"/>
+
+  <!-- Train sweeping left -->
+  <path d="M20,455 Q4,498 12,528 Q50,540 95,528 Q116,492 130,462 Q62,472 20,455 Z"
+        fill="#FDFAF7" opacity="0.82" filter="url(#paint)"/>
+
+  <!-- Dress right side (between figures) -->
+  <path d="M200,234 Q210,258 213,310 Q215,358 205,406
+           Q192,425 180,420 Q186,374 186,310 Q185,268 190,240 Z"
+        fill="#F5EEE5" opacity="0.62"/>
+
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- BOUQUET                                             -->
+  <!-- ═══════════════════════════════════════════════════ -->
+
+  <!-- Stems + ribbon -->
+  <path d="M215,262 Q220,282 216,306" stroke="#5C7A48" stroke-width="3.5" fill="none"
+        stroke-linecap="round" opacity="0.75"/>
+  <path d="M208,260 Q205,278 208,296" stroke="#6B8C55" stroke-width="2.5" fill="none"
+        stroke-linecap="round" opacity="0.6"/>
+  <path d="M208,295 Q212,282 218,295" fill="#C4A882" opacity="0.72"/>
+
+  <!-- Leaves -->
+  <ellipse cx="226" cy="274" rx="11" ry="6" fill="#5C7A48" opacity="0.68"
+           transform="rotate(-35 226 274)"/>
+  <ellipse cx="202" cy="278" rx="9"  ry="5" fill="#4E6A3C" opacity="0.6"
+           transform="rotate(20 202 278)"/>
+
+  <!-- Bouquet mass -->
+  <circle cx="214" cy="238" r="28" fill="#E8B4BC" opacity="0.88" filter="url(#paint)"/>
+  <circle cx="204" cy="228" r="20" fill="#D48898" filter="url(#paint)"/>
+  <circle cx="224" cy="230" r="18" fill="#E8B4BC" filter="url(#paint)"/>
+  <circle cx="211" cy="244" r="15" fill="#FAF0F2" opacity="0.82" filter="url(#paint)"/>
+
+  <!-- White rose blooms -->
+  <circle cx="204" cy="230" r="9"  fill="#FDFAF8" opacity="0.92"/>
+  <circle cx="220" cy="233" r="8"  fill="#FDFAF8" opacity="0.88"/>
+  <circle cx="212" cy="242" r="7"  fill="#FDFAF8" opacity="0.85"/>
+  <circle cx="204" cy="222" r="6"  fill="#FDFAF8" opacity="0.8"/>
+
+  <!-- Flower centres -->
+  <circle cx="204" cy="230" r="3.5" fill="#C9A96E" opacity="0.65"/>
+  <circle cx="220" cy="233" r="3"   fill="#C9A96E" opacity="0.6"/>
+  <circle cx="212" cy="242" r="2.5" fill="#D4A87A" opacity="0.6"/>
+
+  <!-- Pink accent blooms -->
+  <circle cx="198" cy="240" r="7"  fill="#E8B4BC" opacity="0.7"/>
+  <circle cx="226" cy="244" r="6"  fill="#D4919E" opacity="0.65"/>
+
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- GROOM  (right figure, walking away)                -->
+  <!-- ═══════════════════════════════════════════════════ -->
+
+  <!-- Head -->
+  <ellipse cx="300" cy="90" rx="24" ry="28" fill="#9A7860" filter="url(#paint)"/>
+
+  <!-- Hair -->
+  <ellipse cx="300" cy="70" rx="23" ry="14" fill="#3D2B1F" filter="url(#paint)"/>
+  <ellipse cx="313" cy="76" rx="10" ry="11" fill="#3D2B1F" opacity="0.75"/>
+  <ellipse cx="288" cy="74" rx="8"  ry="9"  fill="#4A3228" opacity="0.65"/>
+
+  <!-- Collar / tie peaking over jacket -->
+  <path d="M282,116 Q300,110 318,116 L314,130 Q300,122 286,130 Z"
+        fill="#5C4838" opacity="0.9"/>
+  <path d="M294,116 L298,128 L300,136 L302,128 L306,116 Q300,112 294,116 Z"
+        fill="#FAF8F5" opacity="0.78"/>
+  <path d="M296,127 L300,140 L304,127 Q300,125 296,127 Z"
+        fill="#C9A96E" opacity="0.72"/>
+
+  <!-- Jacket body (back view) -->
+  <path d="M274,118 Q276,110 300,108 Q324,110 326,118 L336,270 Q300,280 264,270 Z"
+        fill="#3D2B1F" filter="url(#paint)"/>
+
+  <!-- Jacket centre seam -->
+  <path d="M300,108 L300,272" stroke="#2A1A12" stroke-width="2" opacity="0.4"/>
+
+  <!-- Jacket pocket / vent detail -->
+  <path d="M282,220 Q282,240 286,260" stroke="#2A1A12" stroke-width="1.5" fill="none" opacity="0.3"/>
+  <path d="M318,220 Q318,240 314,260" stroke="#2A1A12" stroke-width="1.5" fill="none" opacity="0.3"/>
+
+  <!-- Left arm reaching toward bride -->
+  <path d="M276,134 Q252,170 234,208 Q230,216 228,224"
+        stroke="#3D2B1F" stroke-width="17" fill="none" stroke-linecap="round" filter="url(#paint)"/>
+  <!-- Shirt cuff -->
+  <ellipse cx="228" cy="224" rx="10" ry="6" fill="#FAF8F5" opacity="0.75"
+           transform="rotate(-20 228 224)"/>
+
+  <!-- Right arm hanging naturally -->
+  <path d="M324,134 Q336,170 332,218"
+        stroke="#3D2B1F" stroke-width="15" fill="none" stroke-linecap="round" filter="url(#paint)"/>
+
+  <!-- Trousers — left leg -->
+  <path d="M264,268 Q256,345 252,445 Q262,454 275,452 Q278,348 282,270 Z"
+        fill="#2E2018" filter="url(#paint)"/>
+
+  <!-- Trousers — right leg -->
+  <path d="M336,268 Q342,345 344,445 Q332,454 318,452 Q318,348 320,270 Z"
+        fill="#2E2018" filter="url(#paint)"/>
+
+  <!-- Left shoe -->
+  <path d="M250,445 Q240,458 240,468 Q258,474 278,466 Q278,454 266,449 Z"
+        fill="#1A1210" filter="url(#paint)"/>
+
+  <!-- Right shoe -->
+  <path d="M345,443 Q352,456 354,468 Q334,474 316,466 Q316,454 320,448 Z"
+        fill="#1A1210" filter="url(#paint)"/>
+
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- JOINED HANDS (between figures)                      -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <ellipse cx="233" cy="226" rx="11" ry="7" fill="#C8A07A" opacity="0.7"
+           transform="rotate(-18 233 226)"/>
+  <path d="M228,226 Q234,222 240,223" stroke="#C4A882" stroke-width="4.5" fill="none"
+        stroke-linecap="round"/>
+
+</svg>

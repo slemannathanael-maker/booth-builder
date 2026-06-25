@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cobalt:  #0F3D2E;
+  --color-coral:   #C4622D;
+  --color-gold:    #C4922A;
+  --color-ivory:   #FAF8F2;
+  --color-ink:     #0D0D0D;
+  --color-plum:    #1E3A30;
+  --color-muted:   #6B6B6B;
+  --font-display:  var(--font-dm-serif);
+  --font-sans:     var(--font-dm-sans);
+}
+
+body {
+  background: #FAF8F2;
+  color: #0D0D0D;
+  font-family: var(--font-dm-sans), "DM Sans", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes slide-in {
+  from { transform: translateX(-100%); opacity: 0; }
+  to   { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes marquee-bold {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@keyframes strobe-border {
+  0%, 100% { border-color: var(--color-coral); }
+  33%       { border-color: var(--color-cobalt); }
+  66%       { border-color: var(--color-gold); }
+}
+
+/* Thick border accent on hover */
+.viva-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.viva-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 6px 6px 0px #0D0D0D;
+}
+
+.font-display {
+  font-family: var(--font-dm-serif), "DM Serif Display", Georgia, serif;
+}

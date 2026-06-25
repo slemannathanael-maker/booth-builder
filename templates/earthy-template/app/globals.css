@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-terra:   #C4622D;
+  --color-clay:    #A0522D;
+  --color-sage:    #7A8C6E;
+  --color-moss:    #4A5E3A;
+  --color-sand:    #D4B896;
+  --color-linen:   #F5EFE6;
+  --color-bark:    #2C2118;
+  --color-muted:   #8C7B6E;
+  --color-border:  #D9C9B8;
+  --font-display:  var(--font-lora);
+  --font-sans:     var(--font-nunito);
+}
+
+body {
+  background: #F5EFE6;
+  color: #2C2118;
+  font-family: var(--font-nunito), Nunito, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-lora), Lora, Georgia, serif;
+}
+
+@keyframes sway {
+  0%, 100% { transform: rotate(-1deg); }
+  50%       { transform: rotate(1deg); }
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.grove-link {
+  position: relative;
+  display: inline-block;
+  transition: color 0.3s ease;
+}
+.grove-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--color-terra);
+  transition: width 0.35s ease;
+}
+.grove-link:hover { color: var(--color-terra); }
+.grove-link:hover::after { width: 100%; }

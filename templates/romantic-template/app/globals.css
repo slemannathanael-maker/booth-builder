@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-blush:   #E8A0B4;
+  --color-rose:    #A8406A;
+  --color-sage:    #5A8F5A;
+  --color-sage-dark: #3A6A3A;
+  --color-cream:   #FAF6F0;
+  --color-petal:   #EEF5EE;
+  --color-ink:     #2C2026;
+  --color-muted:   #4A3A40;
+  --color-border:  #C8DCC8;
+  --font-display:  var(--font-playfair);
+  --font-sans:     var(--font-lora);
+}
+
+body {
+  background: #FAF6F0;
+  color: #2C2026;
+  font-family: var(--font-lora), Lora, Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-playfair), "Playfair Display", Georgia, serif;
+}
+
+@keyframes float-soft {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-10px); }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes petal-drift {
+  0%   { transform: translateY(0) rotate(0deg) translateX(0); opacity: 0; }
+  10%  { opacity: 1; }
+  90%  { opacity: 0.6; }
+  100% { transform: translateY(-80px) rotate(20deg) translateX(30px); opacity: 0; }
+}
+
+.bloom-link {
+  position: relative;
+  display: inline-block;
+}
+.bloom-link::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--color-rose);
+  transition: width 0.35s ease;
+}
+.bloom-link:hover::after { width: 100%; }
